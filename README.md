@@ -1,7 +1,7 @@
 # OBS Idle Rocket League scene
 
 A self-playing pixel-art scene for stream "Starting soon", "BRB" and "Ending" screens.
-A rocket car drives through a cyberpunk stadium and jumps over obstacles on its own.
+A rocket league car drives through a cyberpunk stadium and jumps over obstacles on its own.
 The text in the middle is set through the URL, so one folder covers every screen.
 
 There are no images, fonts or online links. All the graphics are drawn by code,
