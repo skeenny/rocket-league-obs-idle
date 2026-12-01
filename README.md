@@ -6,8 +6,10 @@ The text in the middle is set through the URL, so one folder covers every screen
 
 There are no images, fonts or online links. All the graphics are drawn by code,
 so the scene works offline and needs no web server.
+<img width="800" height="450" alt="286bb8f2-0f1c-4c72-a2c0-0b025cf299ed" src="https://github.com/user-attachments/assets/d82c3794-a6b6-4524-ab41-846718cbb74e" />
 
 ---
+
 
 ## Quick start
 
