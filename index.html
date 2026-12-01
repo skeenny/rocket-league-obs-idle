@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Runner — OBS idle scene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    Self-playing cyberpunk runner for an OBS browser source (1920×1080).
+
+    URL parameters
+      ?text=BRB%20%7C%20BE%20RIGHT%20BACK   headline (default: STREAM STARTING, "\n" or %0A = line break)
+      &sub=BACK%20IN%205%20MIN              optional small line under the headline
+      &speed=1                              scroll speed multiplier (0.4 – 2)
+      &debug=1                              show hit boxes and AI statistics
+
+    Classic <script> tags are used on purpose (no ES modules) so the scene also
+    runs from file:// without a web server.  Load order matters.
+  -->
+  <canvas id="scene" width="1920" height="1080"></canvas>
+
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/font.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/obstacles.js"></script>
+  <script src="js/car.js"></script>
+  <script src="js/title.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
